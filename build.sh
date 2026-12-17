@@ -138,11 +138,11 @@ cat >> "$BLOG_OUT/index.html" << 'FOOTER'
     &nbsp;·&nbsp;
     <a href="/mentions-legales/" data-i18n="footer.legal">Legal notice</a>
     &nbsp;·&nbsp;
-    <a href="/cgv.pdf" hreflang="fr" type="application/pdf" data-i18n="footer.cgv">Terms and Conditions (PDF in French)</a>
+    <a href="/cgv/" hreflang="fr" data-i18n="footer.cgv">Terms and Conditions (in French)</a>
   </div>
 </footer>
 
-<script src="../js/i18n.js?v=20261217" defer></script>
+<script src="../js/i18n.js?v=20261217-2" defer></script>
 </body>
 </html>
 FOOTER
